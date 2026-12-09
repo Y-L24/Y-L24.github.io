@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal homepage of a CSI205TC student - portfolio, projects and interests." />
+  <title>Yuxuan Luo | Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#128187;</text></svg>" />
+</head>
+<body>
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">~/<span>y-l24</span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">&#9681;</button></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <header id="hero" class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, world! I'm</p>
+      <h1 class="hero-name">Yuxuan Luo</h1>
+      <h2 class="hero-role"><span id="typewriter"></span><span class="cursor">|</span></h2>
+      <p class="hero-blurb">
+        BSc student at Xi'an Jiaotong-Liverpool University (XJTLU), passionate
+        about networks, distributed systems and building things for the web.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View my work</a>
+        <a href="#contact" class="btn btn-outline">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-badge" aria-hidden="true">
+      <pre aria-hidden="true">
+   ┌─────────────┐
+   │  HTTP 200   │
+   │  OK &hearts; GET  │
+   └─────────────┘
+      </pre>
+    </div>
+  </header>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I am a student of the <strong>CSI205TC Networking and Distributed
+          Computing</strong> cohort at XJTLU's Entrepreneur College (Taicang).
+          This page is hosted on <strong>GitHub Pages</strong> as part of my
+          coursework &mdash; deployed straight from a Git repository and served
+          over HTTPS.
+        </p>
+        <p>
+          When I'm not studying, I enjoy tinkering with Linux, writing small
+          Python tools, and learning how the Internet actually works &mdash;
+          one packet at a time.
+        </p>
+      </div>
+      <div class="about-facts">
+        <div class="fact"><span>🎓</span><div><b>University</b>XJTLU, Suzhou</div></div>
+        <div class="fact"><span>📚</span><div><b>Focus</b>Networking &amp; Distributed Computing</div></div>
+        <div class="fact"><span>🌐</span><div><b>Hosted on</b>GitHub Pages</div></div>
+        <div class="fact"><span>📍</span><div><b>Location</b>Taicang, China</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section id="skills" class="section section-alt">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Programming</h3>
+        <div class="tags">
+          <span>Python</span><span>Java</span><span>C</span>
+          <span>JavaScript</span><span>SQL</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Networking</h3>
+        <div class="tags">
+          <span>TCP/IP</span><span>HTTP/HTTPS</span><span>DNS</span>
+          <span>Wireshark</span><span>Socket Programming</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Big Data</h3>
+        <div class="tags">
+          <span>Hadoop</span><span>Spark</span><span>MapReduce</span>
+          <span>PySpark</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Tools &amp; Platforms</h3>
+        <div class="tags">
+          <span>Git</span><span>GitHub</span><span>Linux</span>
+          <span>VS Code</span><span>Docker</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-icon">&#128250;</div>
+        <h3>TCP vs UDP Video Streaming</h3>
+        <p>
+          A Python socket-programming project streaming video over TCP and
+          UDP, with Wireshark packet-level analysis of reliability, latency
+          and throughput.
+        </p>
+        <div class="tags small"><span>Python</span><span>Sockets</span><span>Wireshark</span></div>
+      </article>
+      <article class="project-card">
+        <div class="project-icon">&#128202;</div>
+        <h3>MapReduce Word Count</h3>
+        <p>
+          Word counting implemented three ways: pure Python MapReduce,
+          Hadoop MapReduce and Apache Spark &mdash; with a comparison of the
+          three approaches.
+        </p>
+        <div class="tags small"><span>Python</span><span>Hadoop</span><span>Spark</span></div>
+      </article>
+      <article class="project-card">
+        <div class="project-icon">&#129302;</div>
+        <h3>Machine Learning with Spark MLlib</h3>
+        <p>
+          An end-to-end machine learning workflow on Spark: data loading,
+          preprocessing, feature engineering, model training and evaluation.
+        </p>
+        <div class="tags small"><span>PySpark</span><span>MLlib</span><span>Classification</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section section-alt">
+    <h2 class="section-title">Contact</h2>
+    <p class="contact-blurb">
+      Feel free to reach out &mdash; I'm always happy to talk about
+      technology, study, or collaboration.
+    </p>
+    <div class="contact-links">
+      <a href="https://github.com/Y-L24" class="contact-card" target="_blank" rel="noopener">
+        <span class="contact-icon">&#128187;</span>
+        <div><b>GitHub</b><small>github.com/Y-L24</small></div>
+      </a>
+      <a href="mailto:Yuxuan.Luo24@student.xjtlu.edu.cn" class="contact-card">
+        <span class="contact-icon">&#9993;</span>
+        <div><b>Email</b><small>Yuxuan.Luo24@student.xjtlu.edu.cn</small></div>
+      </a>
+      <a href="#" class="contact-card">
+        <span class="contact-icon">&#127758;</span>
+        <div><b>LinkedIn</b><small>coming soon</small></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>
+      Built with plain HTML, CSS and JavaScript &mdash; no frameworks.<br />
+      &copy; 2026 Yuxuan Luo &middot; Hosted on
+      <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
